@@ -8,7 +8,7 @@ class DecisionService extends ChangeNotifier {
   bool isLoading = false;
   String? errorMessage;
 
-  final String _apiKey = "AIzaSyCW9Mj-6PrfJkOmFJ6vfTOGBFqqWa8yWk8";
+  final String _apiKey = "Ano tara?";
 
   Future<void> analyzeDecision(String decisionPrompt) async {
     isLoading = true;
